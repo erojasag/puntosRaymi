@@ -38,7 +38,7 @@ struct CustomerListView: View {
                     }
                 }
             }
-            .navigationBarHidden(true)
+            .toolbar(.hidden, for: .navigationBar)
             .sheet(isPresented: $showingAddCustomer) {
                 AddCustomerView()
             }

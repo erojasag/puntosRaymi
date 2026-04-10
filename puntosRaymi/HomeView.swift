@@ -52,7 +52,7 @@ struct HomeView: View {
                     .padding(.bottom, 24)
                 }
             }
-            .navigationBarHidden(true)
+            .toolbar(.hidden, for: .navigationBar)
             .sheet(isPresented: $showingAddCustomer) {
                 AddCustomerView()
             }
