@@ -9,7 +9,18 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        CustomerListView()
+        TabView {
+            HomeView()
+                .tabItem {
+                    Label("Home", systemImage: "house.fill")
+                }
+
+            CustomerListView()
+                .tabItem {
+                    Label("Customers", systemImage: "person.2.fill")
+                }
+        }
+        .tint(.appRed)
     }
 }
 
